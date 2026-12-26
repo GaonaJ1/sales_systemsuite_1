@@ -1,0 +1,99 @@
+{
+  "db": {
+    "next": 100,
+    "customers": [
+      {
+        "id": 1,
+        "name": "Northside Hardware",
+        "email": "buy@northside.example",
+        "phone": "555-0101"
+      },
+      {
+        "id": 2,
+        "name": "Vega Builders",
+        "email": "ops@vega.example",
+        "phone": "555-0102"
+      }
+    ],
+    "products": [
+      {
+        "id": 1,
+        "name": "Starter kit",
+        "sku": "ST-1",
+        "price": 450,
+        "stock": 30
+      },
+      {
+        "id": 2,
+        "name": "Pro kit",
+        "sku": "PR-1",
+        "price": 1200,
+        "stock": 12
+      },
+      {
+        "id": 3,
+        "name": "Service visit",
+        "sku": "SV-1",
+        "price": 800,
+        "stock": 100
+      }
+    ],
+    "deals": [
+      {
+        "id": 1,
+        "customer": 1,
+        "title": "Quarterly restock",
+        "value": 9000,
+        "stage": "Proposal"
+      },
+      {
+        "id": 2,
+        "customer": 2,
+        "title": "Site fit-out",
+        "value": 24000,
+        "stage": "Qualified"
+      },
+      {
+        "id": 3,
+        "customer": 1,
+        "title": "Trial order",
+        "value": 1800,
+        "stage": "Won"
+      }
+    ],
+    "quotes": [],
+    "leads": [],
+    "prospects": [],
+    "ops": [],
+    "devices": [],
+    "telemetry": [],
+    "notes": [
+      {
+        "id": 50,
+        "customerId": 1,
+        "title": "Confirm Q1 restock delivery window",
+        "dueDate": "2026-12-28",
+        "done": false,
+        "createdAt": "12/25/2026"
+      },
+      {
+        "id": 51,
+        "customerId": 2,
+        "title": "Send installation checklist after site walk",
+        "dueDate": "2027-01-01",
+        "done": false,
+        "createdAt": "12/25/2026"
+      }
+    ]
+  },
+  "history": [],
+  "activity": [
+    {
+      "id": 1,
+      "label": "Initialized workspace with starter records",
+      "category": "System",
+      "at": "12/25/2026, 11:46:27 PM"
+    }
+  ],
+  "updatedAt": "2026-12-25T23:46:27.621Z"
+}
